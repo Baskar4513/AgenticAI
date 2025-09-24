@@ -14,5 +14,6 @@ def main():
 
     print(cleaned_articles)
     print(processed_articles)
+    print("processed rticles:", processed_articles)
 if __name__ == '__main__':
     main()
